@@ -25,6 +25,6 @@ nothing about the maintainer's own machines, accounts, private repositories or e
   merges. Every push starts another review, so fix a 🔵 only in a push that also fixes something
   else; otherwise reply why not and resolve its thread. Forks, drafts and bots' pull requests get
   no review.
-- **The maintainer's `gemini-review` label on a pull request adds a Gemini review**
+- **Gemini reviews each ready pull request push the maintainer makes**
   (`gemini-code-review.yml`, from prince-gemini-pr-review-workflow), which comments and never
-  approves.
+  approves. Forks, drafts and bots' pull requests get no review.
